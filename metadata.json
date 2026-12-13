@@ -1,0 +1,6 @@
+{
+  "name": "AeroStride",
+  "description": "An open sunlit Frutiger Aero 3D third-person world built purely for free exploration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
